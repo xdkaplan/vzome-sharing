@@ -14,7 +14,7 @@ layout: design
 <div style="color: gray;">
   <p><strong>AI Overview</strong></p>
   <p>Fractional LP guide, then exact 0/1 rounding. Cat mesh at 1.5x scale (s7.65), tail loop preserved. 381 nodes, 516 panels / 369 merged, 897 struts, fit 0.0804, sign flips 202/897, mean normal deviation 15.32 degrees, Euler 0. At the smaller s5.1 scale exact closure amputated the tail (the Bobtail Cat); at 1.5x the tail tube is wide enough that the genus-1 loop survives, Euler 0 matching the target.</p>
-  <p>Preview (<code>Tailed-Cat.shapes.json</code>, loaded automatically by the viewer) renders typed balls and red/yellow/blue struts plus merged panels, in the same shapes format as the Zimmer bunny. The <code>.vZome</code> source is a generic mesh import, so its own connectors render tiny.</p>
+  <p>Preview (<code>Tailed-Cat.shapes.json</code>, loaded automatically by the viewer) renders typed balls and red/yellow/blue struts plus the 516 unmerged panels (369 merged faces in the mesh metadata), in the same shapes format as the Zimmer bunny. The <code>.vZome</code> source is a generic mesh import, so its own connectors render tiny.</p>
 </div>
 
 [Source folder](<https://github.com/xdkaplan/vzome-sharing/tree/main/2026/12/21/16-15-56-000Z-Tailed-Cat/>)
