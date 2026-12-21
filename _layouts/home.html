@@ -4,7 +4,7 @@ layout: page
 
 {{ content }}
 
-{% assign posts = paginator.posts | default: site.posts %}
+{% assign posts = site.pages | where: "layout", "design" | sort: "url" | reverse %}
 
 <!-- role="list" needed so that `list-style: none` in Safari doesn't remove the list semantics -->
 <ul class="posts-list list-unstyled" role="list">
@@ -13,7 +13,9 @@ layout: page
     <article>
 
       {% capture excerpt_vzome %}
-        {%- if post.description -%}
+        {%- if post.share-description -%}
+          {{ post.share-description | strip_html | xml_escape  }}
+        {%- elsif post.description -%}
           {{ post.description | strip_html | xml_escape  }}
         {%- else -%}
         {%- endif -%}
@@ -56,10 +58,12 @@ layout: page
         {% endif %}
       </a>
 
+      {% if post.date %}
       <p class="post-meta">
         {% assign date_format = site.date_format | default: "%B %-d, %Y" %}
         Posted on {{ post.date | date: date_format }}
       </p>
+      {% endif %}
 
       {% if thumbnail != "" %}
       <div class="post-image post-image-small">
