@@ -11,12 +11,10 @@ layout: design
         src="https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-53-000Z-Gyroid-Big/Gyroid-Big.svg" >
   </vzome-viewer>
 
-**AI Overview**
-
-```text
-Fractional LP guide, then exact 0/1 rounding, canonical objective (few intentional faces, exact-axis normals). Canonical gyroid, period 16, R9.2, asymmetric a=4. 978 nodes, 1352 panels / 818 merged, 2332 struts, fit 0.0856, merged sign flips 262/1798, mean normal deviation 15.6 degrees, Euler -2.
-
-Preview (`Gyroid-Big.shapes.json`, loaded automatically by the viewer) renders typed balls and red/yellow/blue struts plus merged panels, in the same shapes format as the Zimmer bunny. The `.vZome` source is a generic mesh import, so its own connectors render tiny.
-```
+<div style="color: gray;">
+  <p><strong>AI Overview</strong></p>
+  <p>Fractional LP guide, then exact 0/1 rounding, canonical objective (few intentional faces, exact-axis normals). Canonical gyroid, period 16, R9.2, asymmetric a=4. 978 nodes, 1352 panels / 818 merged, 2332 struts, fit 0.0856, merged sign flips 262/1798, mean normal deviation 15.6 degrees, Euler -2.</p>
+  <p>Preview (<code>Gyroid-Big.shapes.json</code>, loaded automatically by the viewer) renders typed balls and red/yellow/blue struts plus merged panels, in the same shapes format as the Zimmer bunny. The <code>.vZome</code> source is a generic mesh import, so its own connectors render tiny.</p>
+</div>
 
 [Source folder](<https://github.com/xdkaplan/vzome-sharing/tree/main/2026/12/21/16-07-53-000Z-Gyroid-Big/>)
