@@ -1,6 +1,6 @@
 ---
 title: Gyroid Medium
-share-description: AI Overview: Fractional-LP + exact-rounding zome solve. Canonical gyroid, period 8, R4.6. 263 nodes, 363 panels / 257 merged, 628 struts, fit 0.0918, merged sign flips 66/522, mean normal deviation 16.4 degrees, Euler -2.
+share-description: "AI Overview: Fractional-LP + exact-rounding zome solve. Canonical gyroid, period 8, R4.6. 263 nodes, 363 panels / 257 merged, 628 struts, fit 0.0918, merged sign flips 66/522, mean normal deviation 16.4 degrees, Euler -2."
 image: https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-52-000Z-Gyroid-Medium/Gyroid-Medium.svg
 layout: design
 ---

@@ -1,6 +1,6 @@
 ---
 title: Gyroid Big
-share-description: AI Overview: Fractional-LP + exact-rounding zome solve. Canonical gyroid, period 16, R9.2, asymmetric a=4. 978 nodes, 1352 panels / 818 merged, 2332 struts, fit 0.0856, merged sign flips 262/1798, mean normal deviation 15.6 degrees, Euler -2.
+share-description: "AI Overview: Fractional-LP + exact-rounding zome solve. Canonical gyroid, period 16, R9.2, asymmetric a=4. 978 nodes, 1352 panels / 818 merged, 2332 struts, fit 0.0856, merged sign flips 262/1798, mean normal deviation 15.6 degrees, Euler -2."
 image: https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-53-000Z-Gyroid-Big/Gyroid-Big.svg
 layout: design
 ---

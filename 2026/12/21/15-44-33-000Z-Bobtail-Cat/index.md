@@ -1,6 +1,6 @@
 ---
 title: Bobtail Cat
-share-description: AI Overview: Fractional-LP + exact-rounding zome solve of a cat mesh. 153 nodes, 160 merged panels, fit 0.0984. The tail was lost in exact rounding, hence bobtail.
+share-description: "AI Overview: Fractional-LP + exact-rounding zome solve of a cat mesh. 153 nodes, 160 merged panels, fit 0.0984. The tail was lost in exact rounding, hence bobtail."
 image: https://xdkaplan.github.io/vzome-sharing/2026/12/21/15-44-33-000Z-Bobtail-Cat/Bobtail-Cat.svg
 layout: design
 ---
