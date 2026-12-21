@@ -1,0 +1,18 @@
+---
+title: Gyroid Medium
+share-description: Fractional-LP + exact-rounding zome solve. Canonical gyroid, period 8, R4.6. 263 nodes, 363 panels / 257 merged, 628 struts, fit 0.0918, merged sign flips 66/522, mean normal deviation 16.4 degrees, Euler -2.
+image: https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-52-000Z-Gyroid-Medium/Gyroid-Medium.svg
+layout: design
+---
+
+  <vzome-viewer style="width: 100%; height: 60dvh"
+        src="https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-52-000Z-Gyroid-Medium/Gyroid-Medium.vZome" >
+    <img  style="width: 100%"
+        src="https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-52-000Z-Gyroid-Medium/Gyroid-Medium.svg" >
+  </vzome-viewer>
+
+Fractional LP guide, then exact 0/1 rounding, canonical objective (few intentional faces, exact-axis normals). Canonical gyroid, period 8, R4.6. 263 nodes, 363 panels / 257 merged, 628 struts, fit 0.0918, merged sign flips 66/522, mean normal deviation 16.4 degrees, Euler -2.
+
+Preview (`Gyroid-Medium.shapes.json`, loaded automatically by the viewer) renders typed balls and red/yellow/blue struts plus merged panels, in the same shapes format as the Zimmer bunny. The `.vZome` source is a generic mesh import, so its own connectors render tiny.
+
+[Source folder](<https://github.com/xdkaplan/vzome-sharing/tree/main/2026/12/21/16-07-52-000Z-Gyroid-Medium/>)

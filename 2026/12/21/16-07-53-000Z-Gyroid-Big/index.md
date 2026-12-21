@@ -1,0 +1,18 @@
+---
+title: Gyroid Big
+share-description: Fractional-LP + exact-rounding zome solve. Canonical gyroid, period 16, R9.2, asymmetric a=4. 978 nodes, 1352 panels / 818 merged, 2332 struts, fit 0.0856, merged sign flips 262/1798, mean normal deviation 15.6 degrees, Euler -2.
+image: https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-53-000Z-Gyroid-Big/Gyroid-Big.svg
+layout: design
+---
+
+  <vzome-viewer style="width: 100%; height: 60dvh"
+        src="https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-53-000Z-Gyroid-Big/Gyroid-Big.vZome" >
+    <img  style="width: 100%"
+        src="https://xdkaplan.github.io/vzome-sharing/2026/12/21/16-07-53-000Z-Gyroid-Big/Gyroid-Big.svg" >
+  </vzome-viewer>
+
+Fractional LP guide, then exact 0/1 rounding, canonical objective (few intentional faces, exact-axis normals). Canonical gyroid, period 16, R9.2, asymmetric a=4. 978 nodes, 1352 panels / 818 merged, 2332 struts, fit 0.0856, merged sign flips 262/1798, mean normal deviation 15.6 degrees, Euler -2.
+
+Preview (`Gyroid-Big.shapes.json`, loaded automatically by the viewer) renders typed balls and red/yellow/blue struts plus merged panels, in the same shapes format as the Zimmer bunny. The `.vZome` source is a generic mesh import, so its own connectors render tiny.
+
+[Source folder](<https://github.com/xdkaplan/vzome-sharing/tree/main/2026/12/21/16-07-53-000Z-Gyroid-Big/>)
