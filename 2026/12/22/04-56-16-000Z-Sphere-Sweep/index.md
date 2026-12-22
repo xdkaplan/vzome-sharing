@@ -18,7 +18,7 @@ layout: design
   <p>The scale stays fixed while you scrub, so the size change is real.
   Drag the sphere to turn it, scroll to zoom. Panel colors blend plain
   shading with the usual vZome color for each panel direction, half and
-  half; the dropdown offers other colorings. Sizes under r=0.6 are
+  half; the dropdown offers other colorings. Struts are colored by direction, red, blue, and yellow. Sizes under r=0.6 are
   smaller than the panels themselves, and the largest size, r=9.0, is
   not finished yet.</p>
 </div>
